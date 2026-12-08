@@ -1,0 +1,33 @@
+# Generated backend assemblies
+/Plugins/Managed/*.dll
+/Plugins/Managed/*.pdb
+/Plugins/Managed/*.xml
+/Plugins/Managed/*.pdb.meta
+/Plugins/Managed/*.xml.meta
+
+# IDE generated files
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+*.pidb
+*.booproj
+*.svd
+
+# Build artifacts
+/[Bb]in/
+/[Oo]bj/
+/[Bb]uilds/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

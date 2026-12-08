@@ -1,0 +1,13 @@
+{
+  "name": "TableTop.Unity.PlayMode.Tests",
+  "rootNamespace": "TableTop.Unity.Tests",
+  "references": [
+    "TableTop.Unity.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

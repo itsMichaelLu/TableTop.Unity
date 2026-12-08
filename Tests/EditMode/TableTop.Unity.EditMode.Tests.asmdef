@@ -1,0 +1,15 @@
+{
+  "name": "TableTop.Unity.EditMode.Tests",
+  "rootNamespace": "TableTop.Unity.Tests",
+  "references": [
+    "TableTop.Unity.Core"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

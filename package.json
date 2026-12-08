@@ -1,0 +1,13 @@
+{
+  "name": "com.tabletop.unity",
+  "version": "0.1.0",
+  "displayName": "TableTop Unity",
+  "description": "Reusable Unity application, presentation, persistence and multiplayer infrastructure for TableTop games.",
+  "unity": "6000.6",
+  "keywords": [
+    "tabletop",
+    "board-games",
+    "framework"
+  ],
+  "dependencies": {}
+}
