@@ -1,0 +1,13 @@
+{
+  "name": "TableTop.Unity.Presentation",
+  "rootNamespace": "TableTop.Unity.Presentation",
+  "references": [
+    "TableTop.Unity.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

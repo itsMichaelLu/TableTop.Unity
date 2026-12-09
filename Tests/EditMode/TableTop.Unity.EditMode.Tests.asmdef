@@ -2,7 +2,8 @@
   "name": "TableTop.Unity.EditMode.Tests",
   "rootNamespace": "TableTop.Unity.Tests",
   "references": [
-    "TableTop.Unity.Core"
+    "TableTop.Unity.Core",
+    "TableTop.Unity.Presentation"
   ],
   "includePlatforms": [
     "Editor"
