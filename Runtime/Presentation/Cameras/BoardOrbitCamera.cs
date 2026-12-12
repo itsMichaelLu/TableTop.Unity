@@ -222,6 +222,28 @@ namespace TableTop.Unity.Presentation.Cameras
             _lastAspect = aspect;
         }
 
+        public void SetView(
+            Vector3 pivot,
+            float pitch,
+            float yaw,
+            float zoomFactor)
+        {
+            if (!IsInitialized)
+                return;
+
+            _pivot = pivot;
+            _pitch = Mathf.Clamp(pitch, MinimumPitch, MaximumPitch);
+            _yaw = Mathf.Repeat(yaw, 360f);
+
+            _zoomFactor = Mathf.Clamp(
+                zoomFactor,
+                _minimumZoomFactor,
+                _maximumZoomFactor);
+
+            ClampPivot();
+            ApplyView();
+        }
+
         private void LateUpdate()
         {
             if (!IsInitialized)
